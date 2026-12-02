@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+
+<?xml-stylesheet type="text/css" href="5.2.css"?> 
+
+<catalog>
+    <book>
+        <title>Clean Code</title>
+        <author>Robert C. Martin</author>
+        <year>2008</year>
+        <publisher>Prentice Hall</publisher>
+
+        <title>Lords of the Ring</title>
+        <author>J.R.R. Tolkein</author>
+        <year>1954</year>
+        <publisher>George Allen y Unwin</publisher>
+
+        <title>Harry Potter</title>
+        <author>J.K. Rowling</author>
+        <year>1997</year>
+        <publisher>Bloomsbury</publisher>
+
+        <title>El niñ o de la luna</title>
+        <author>Carlos Ruiz Zafón</author>
+        <year>2005</year>
+        <publisher>Planeta</publisher>
+    </book>
+    <!-- Agrega al menos tres libros más siguiendo este formato -->
+</catalog>
